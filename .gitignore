@@ -1,0 +1,21 @@
+# Personal config and state
+loop_config.json
+loop_state.json
+
+# Captures, logs and anything from the vendor's app. Never commit these.
+*.apk
+*.xapk
+*.aab
+bugreport*
+*.zip
+*.pcap
+*.pcapng
+*btsnoop*
+Scripttest*.txt
+*Results*.txt
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
